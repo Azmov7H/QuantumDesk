@@ -2,6 +2,10 @@
 
 Next.js 15 (App Router) client for **QuantumLeap**, the scientific publishing and collaboration platform: landing page, auth, posts with comments, dashboard, chat, notifications, user directory, and settings.
 
+**Live:** https://quantum-desk.vercel.app
+
+![QuantumLeap landing page](docs/screenshots/quantumleap-landing.png)
+
 > **Product name:** the canonical name is **QuantumLeap**. This folder is still called `QuantumDesk` and the package is still named `quantum-relativity`; both are legacy names scheduled for migration in `TASK-06-01`. Do not introduce a third name.
 
 The API lives in the sibling repository **`be-quantumLeap`** (separate repo, separate deployable). This frontend only documents itself; see [the backend README](../be-quantumLeap/README.md) for the server.
